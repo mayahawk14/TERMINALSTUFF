@@ -1,6 +1,9 @@
 # TERMINALSTUFF
 Miscellaneous programs made for fun or for practical benefit in my local terminal
 
+## classtest.py
+Just a small script to teach myself more on Python classes, since I hadn't coded in it in a while! I missed it sooo much
+
 ## deleteCache
 I had an issue where my system data was taking up a crapton of space on my computer, and my fastest solution was a short script that essentially deletes the unwanted contents of any folder you specify. For me, it was the cache files of any site I hardly visit or that is hoarding info unnecessarily.
 
