@@ -1,13 +1,13 @@
 # TERMINALSTUFF
 Miscellaneous programs made for fun or for practical benefit in my local terminal
 
-# Hangman
+# [Hangman](hangman.py)
 Self explanatory. Fun in-terminal hangman game with CS-related words lol
 
-# Discrete Math Functions
+# [Discrete Math Functions](discreteMathFuncs.py)
 A small script I wrote to quickly do some of my monotonous Discrete Math homework, specifically the logic functions. I actually loved this class and it was kind of fun, but how easy some of the homeworks were led me to wanting to automate it not-so-quickly lol
 
-## classtest.py
+## [classtest.py](classtest.py)
 Just a small script to teach myself more on Python classes, since I hadn't coded in it in a while! I missed it sooo much
 
 
