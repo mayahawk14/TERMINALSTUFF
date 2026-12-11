@@ -1,6 +1,9 @@
 # TERMINALSTUFF
 Miscellaneous programs made for fun or for practical benefit in my local terminal
 
+# Hangman
+Self explanatory. Fun in-terminal hangman game with CS-related words lol
+
 # Discrete Math Functions
 A small script I wrote to quickly do some of my monotonous Discrete Math homework, specifically the logic functions. I actually loved this class and it was kind of fun, but how easy some of the homeworks were led me to wanting to automate it not-so-quickly lol
 
