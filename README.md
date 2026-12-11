@@ -10,7 +10,7 @@ A small script I wrote to quickly do some of my monotonous Discrete Math homewor
 ## [classtest.py](classtest.py)
 Just a small script to teach myself more on Python classes, since I hadn't coded in it in a while! I missed it sooo much
 
-## Phone Number Generator
+## [Phone Number Generator](phoneNum.py)
 Idk I just wanted to play with random generator and phone numbers popped into my head. I also missed working with python so
 
 ## deleteCache
